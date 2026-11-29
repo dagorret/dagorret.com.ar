@@ -1,8 +1,11 @@
 ---
 title: "El desorden de los primos"
 date: 2026-11-29
-slug: el-desorden-de-los-primos
-lang: es
+slug: "el-desorden-de-los-primos"
+translation_key: "el-desorden-de-los-primos"
+lang: "es"
+categories: ["Matemáticas","Ciencia"]
+tags: ["Entropía","Claude Shannon","Bernhard Riemann"]
 ---
 
 *Qué mide la entropía cuando se la aplica a algo que no tiene nada de azar*
