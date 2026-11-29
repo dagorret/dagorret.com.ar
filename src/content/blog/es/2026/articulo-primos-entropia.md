@@ -1,4 +1,9 @@
-# El desorden de los primos
+---
+title: "El desorden de los primos"
+date: 2026-11-29
+slug: el-desorden-de-los-primos
+lang: es
+---
 
 *Qué mide la entropía cuando se la aplica a algo que no tiene nada de azar*
 

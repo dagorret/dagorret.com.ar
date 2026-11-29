@@ -1,4 +1,9 @@
-# The Disorder of the Primes
+---
+title: "The Disorder of the Primes"
+date: 2026-11-29
+slug: the-disorder-of-the-primes
+lang: en
+---
 
 *What entropy measures when it is applied to something with no randomness at all*
 
