@@ -1,8 +1,11 @@
 ---
 title: "The Disorder of the Primes"
 date: 2026-11-29
-slug: the-disorder-of-the-primes
-lang: en
+slug: "the-disorder-of-the-primes"
+translation_key: "el-desorden-de-los-primos"
+lang: "en"
+categories: ["Mathematics","Science"]
+tags: ["Entropy","Claude Shannon","Bernhard Riemann"]
 ---
 
 *What entropy measures when it is applied to something with no randomness at all*
