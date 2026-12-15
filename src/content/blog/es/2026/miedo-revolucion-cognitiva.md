@@ -1,3 +1,4 @@
+---
 title: "El miedo de cada revolución cognitiva"
 date: 2026-12-15
 slug: "el-miedo-de-cada-revolucion-cognitiva"
@@ -5,6 +6,7 @@ translation_key: "el-miedo-de-cada-revolucion-cognitiva"
 lang: "es"
 categories: ["Inteligencia Artificial", "Filosofía"]
 tags: ["Keynes", "Platón", "Landemore"]
+---
 
 El reproche que viene con cada herramienta
 
